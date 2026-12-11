@@ -1,0 +1,26 @@
+2. REST API Endpoints
+Method	Endpoint	Purpose	Success Code
+GET
+/api/courses
+List all courses	200
+GET
+/api/courses/<id>
+Get one course	200
+POST
+/api/courses
+Create a course	201
+PUT
+/api/courses/<id>
+Update a course	200
+DELETE
+/api/courses/<id>
+Delete a course	200
+
+
+{
+  "id": 1,
+  "name": "Learn Flask",
+  "description": "Build REST APIs with Flask",
+  "target_date": "2025-12-31",
+  "status": "In Progress"
+}
